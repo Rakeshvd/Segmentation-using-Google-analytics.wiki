@@ -1,6 +1,6 @@
 # Segmentation using Google analytics
 
-**Product: The Google Merchandise Store.****
+**Product: The Google Merchandise Store.**
 
 The Google Merchandise Store is an e-commerce site that sells Google-branded merchandise.
 
