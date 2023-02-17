@@ -107,7 +107,9 @@ ii. Select "contains" and enter the name of the social media. This name must be 
 <img width="953" alt="image" src="https://user-images.githubusercontent.com/19198181/219636229-637f972b-8f5b-4646-aee8-10bbf9d0f0db.png">
 
 
-### Some useful pre-defined segmentation available in Google Analytics
+### 2. Pre-defined segments
+
+## Some useful pre-defined segmentation available in Google Analytics
 
 ### 1. Demographic
 If the user is logged into their google account, google analytics captures age and gender of the user.
