@@ -14,7 +14,7 @@ It is the process of separating users into distinct groups, or segments, based o
 
 ## Why does user segmentation matter?
 
-User segmentation helps organizations understand their user base. While no two users may be alike, co-horting groups of similar users can expose the attributes common to a company’s most successful customers. 
+User segmentation helps organizations understand their user base. While no two users may be alike, groups of similar users can expose the attributes common to a company’s most successful customers. 
 
 
 ## Segmentation in Google Analytics:
